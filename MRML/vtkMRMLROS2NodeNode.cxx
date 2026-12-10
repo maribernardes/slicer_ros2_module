@@ -726,3 +726,13 @@ void vtkMRMLROS2NodeNode::ReadXMLAttributes(const char** atts)
   // It handles cases where Publishers and Subscribers are read before the ROS2Node
   this->Create(mROS2NodeName);
 }
+
+// Added by Mariana
+long long vtkMRMLROS2NodeNode::GetROS2TimeNanoseconds() const
+{
+  if (!mInternals || !mInternals->mNodePointer) {
+    return -1;
+  }
+  return static_cast<long long>(
+    mInternals->mNodePointer->get_clock()->now().nanoseconds());
+}

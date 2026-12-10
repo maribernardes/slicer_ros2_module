@@ -127,6 +127,10 @@ class VTK_SLICER_ROS2_MODULE_MRML_EXPORT vtkMRMLROS2NodeNode: public vtkMRMLNode
   void ReadXMLAttributes(const char** atts) override;
   void WriteXML(std::ostream& of, int indent) override;
 
+  // Current ROS time in nanoseconds, or -1 if the ROS node is unavailable.
+  // Added by Mariana
+  long long GetROS2TimeNanoseconds() const;
+
  protected:
   vtkMRMLROS2NodeNode();
   ~vtkMRMLROS2NodeNode();
