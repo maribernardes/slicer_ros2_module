@@ -27,6 +27,8 @@ generate_ros2_nodes(
   "sensor_msgs/msg/Joy"
   "sensor_msgs/msg/JointState"
   "geometry_msgs/msg/PoseArray"
+  # For SmartTemplate Robot - by Mariana
+  "geometry_msgs/msg/Point"
 
   SUBSCRIBERS
   "geometry_msgs/msg/PoseStamped"
